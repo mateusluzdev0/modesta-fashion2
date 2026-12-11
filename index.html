@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modesta Fashion | Coleção de Natal</title>
+  <meta name="description" content="Modesta Fashion: escolha suas peças, monte seu pedido e finalize pelo WhatsApp.">
+  <meta name="theme-color" content="#12382a">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="topo" id="topo">
+    <div class="container topo-conteudo">
+      <a href="#inicio" class="marca">
+        <img src="assets/logo.png" alt="" class="marca-logo" onerror="this.remove()">
+        <span>Modesta Fashion</span>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Menu principal">
+        <a href="#inicio">Início</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#instagram">Instagram</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+
+      <div class="topo-acoes">
+        <a href="#catalogo" class="botao botao-pequeno ver-produtos">Ver produtos</a>
+
+        <a href="https://www.instagram.com/Modesta.fashion_/" target="_blank" rel="noopener" class="icone" aria-label="Instagram da Modesta Fashion">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.2" cy="6.8" r="1" class="cheio"/>
+          </svg>
+        </a>
+
+        <button type="button" class="icone" id="abrir-carrinho" aria-label="Abrir carrinho">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 8h14l-1 13H6L5 8z"/>
+            <path d="M9 10V6a3 3 0 0 1 6 0v4"/>
+          </svg>
+          <span class="contador" id="contador">0</span>
+        </button>
+
+        <button type="button" class="icone botao-menu" id="botao-menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- BANNER PRINCIPAL -->
+    <section class="banner" id="inicio">
+      <div class="luzes" id="luzes" aria-hidden="true"></div>
+
+      <div class="container banner-conteudo">
+        <div class="banner-texto">
+          <p class="selo">Edição especial de Natal</p>
+          <h1>Seu Natal pede um look <em>inesquecível</em></h1>
+          <p>Escolha suas peças favoritas, monte seu pedido e finalize com a gente pelo WhatsApp.</p>
+          <div class="banner-botoes">
+            <a href="#catalogo" class="botao botao-dourado">COMPRE AGORA</a>
+            <a href="#catalogo" class="botao botao-contorno">VER CATÁLOGO</a>
+          </div>
+        </div>
+
+        <div class="banner-imagem">
+          <!-- Ilustração que aparece enquanto não existir a foto assets/images/destaque.jpg -->
+          <svg viewBox="0 0 300 380" aria-hidden="true">
+            <rect width="300" height="380" fill="#8e1b2c"/>
+            <path d="M150 62 L205 155 H178 L232 235 H196 L252 310 H48 L104 235 H68 L122 155 H95 Z" fill="#12382a"/>
+            <rect x="138" y="310" width="24" height="30" fill="#b8913f"/>
+            <path d="M150 34 l7 17 18 1 -14 12 5 18 -16 -10 -16 10 5 -18 -14 -12 18 -1z" fill="#e3c57a"/>
+            <g fill="#e3c57a">
+              <circle cx="140" cy="130" r="5"/><circle cx="170" cy="190" r="5"/><circle cx="118" cy="214" r="5"/>
+              <circle cx="190" cy="270" r="5"/><circle cx="104" cy="288" r="5"/><circle cx="150" cy="252" r="5"/>
+            </g>
+          </svg>
+          <img src="assets/images/destaque.jpg" alt="Destaque da coleção de Natal Modesta Fashion" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <!-- CATÁLOGO -->
+    <section class="secao" id="catalogo">
+      <div class="container">
+        <h2>Catálogo de Natal</h2>
+        <p class="subtitulo">Toque em uma categoria e adicione suas peças ao carrinho.</p>
+        <p class="aviso-demo" id="aviso-demo" hidden>
+          <strong>Catálogo de demonstração:</strong> os preços são apenas exemplos, e os itens marcados com [DEMO] são ilustrativos.
+        </p>
+
+        <div class="filtros" id="filtros"></div>
+        <div class="produtos" id="produtos"></div>
+
+        <noscript><p class="aviso-demo">Ative o JavaScript para ver os produtos.</p></noscript>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="secao secao-verde" id="instagram">
+      <div class="container centro">
+        <h2>Acompanhe as novidades</h2>
+        <p class="subtitulo">Siga a Modesta Fashion no Instagram e veja os lançamentos de perto.</p>
+        <a href="https://www.instagram.com/Modesta.fashion_/" target="_blank" rel="noopener" class="botao botao-dourado">Seguir @Modesta.fashion_</a>
+      </div>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section class="secao" id="localizacao">
+      <div class="container centro">
+        <div class="cartao-local">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/>
+            <circle cx="12" cy="10" r="2.500"/>
+          </svg>
+          <h2>Venha nos visitar</h2>
+          <p class="subtitulo">Veja a localização da Modesta Fashion no Google Maps e trace sua rota.</p>
+          <a href="https://maps.app.goo.gl/zRUJYEX7RHEJ6JCDA?g_st=ac" target="_blank" rel="noopener" class="botao botao-vermelho">COMO CHEGAR</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div class="marca">
+        <img src="assets/logo.png" alt="" class="marca-logo" onerror="this.remove()">
+        <span>Modesta Fashion</span>
+      </div>
+
+      <ul>
+        <li><a href="https://wa.me/5522992930564" target="_blank" rel="noopener">WhatsApp: (22) 99293-0564</a></li>
+        <li><a href="https://www.instagram.com/Modesta.fashion_/" target="_blank" rel="noopener">Instagram: @Modesta.fashion_</a></li>
+        <li><a href="https://maps.app.goo.gl/zRUJYEX7RHEJ6JCDA?g_st=ac" target="_blank" rel="noopener">Localização no Google Maps</a></li>
+      </ul>
+
+      <p class="direitos">© <span id="ano">2026</span> Modesta Fashion. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- CARRINHO -->
+  <div class="fundo" id="fundo"></div>
+
+  <aside class="carrinho" id="carrinho" role="dialog" aria-modal="true" aria-labelledby="titulo-carrinho">
+    <div class="carrinho-topo">
+      <h2 id="titulo-carrinho">Seu carrinho</h2>
+      <button type="button" class="fechar" id="fechar-carrinho" aria-label="Fechar carrinho">×</button>
+    </div>
+
+    <div class="carrinho-corpo">
+      <p class="vazio" id="carrinho-vazio">Seu carrinho está vazio. Escolha uma peça no catálogo.</p>
+      <ul class="itens" id="itens"></ul>
+
+      <form id="form-pedido" novalidate>
+        <div class="resumo">
+          <h3>Resumo da compra</h3>
+          <p><span>Quantidade de peças</span><span id="resumo-quantidade">0</span></p>
+          <p><span>Subtotal</span><span id="resumo-subtotal">R$ 0,00</span></p>
+          <p class="total"><span>Total</span><span id="resumo-total">R$ 0,00</span></p>
+          <small>Entrega e forma de pagamento são combinadas pelo WhatsApp.</small>
+        </div>
+
+        <label for="nome">Seu nome</label>
+        <input type="text" id="nome" name="nome" autocomplete="name" maxlength="60" placeholder="Digite seu nome">
+        <p class="erro" id="erro-nome" role="alert"></p>
+
+        <button type="submit" class="botao botao-verde largo">Finalizar pedido no WhatsApp</button>
+        <a class="link-reserva" id="link-whatsapp" target="_blank" rel="noopener" hidden>O WhatsApp não abriu? Toque aqui.</a>
+      </form>
+    </div>
+  </aside>
+
+  <div class="mensagem" id="mensagem" role="status"></div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
